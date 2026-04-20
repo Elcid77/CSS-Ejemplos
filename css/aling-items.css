@@ -1,0 +1,43 @@
+/* Contenedor principal del menú */
+.navbar {
+  display: flex;
+  justify-content: center; 
+  align-items: flex-end;  
+  padding: 1rem 2rem;
+  background-color: #333;
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+ justify-content: space-between;
+ 
+}
+/* align-items: stretch;     Estira los hijos (default) */
+  /* align-items: flex-start; al inicio del eje transversal */
+  /* align-items: flex-end;   al final del eje transversal */
+  /* align-items: center;     centrado en el eje transversal */
+  /* align-items: baseline;   alineados por la línea base del texto */
+
+
+.nav-links a {
+  font-size: 1.5rem;
+}
+.nav-links a:hover {
+  color: #ff9900;
+}
+
+/* Contenedor del logo */
+.logo {
+  display: flex;
+  align-items: center;
+  height: 50px; /* Define una altura máxima para el menú */
+}
+
+/* La imagen del logo */
+.logo img {
+  height: 200%; /* Se adapta a la altura del contenedor .logo */
+  width: auto; /* Mantiene la proporción original */
+  display: block;
+}

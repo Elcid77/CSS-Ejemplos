@@ -1,0 +1,40 @@
+/* Contenedor principal del menú */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* Separa el logo de los links */
+  align-items: center;            /* Centra verticalmente los elementos */
+  padding: 1rem 2rem;
+  background-color: #333;
+  color: white;
+}
+
+/* La lista de enlaces */
+.nav-links {
+  display: flex;                  /* Convierte la lista en fila */
+  gap: 20px;                      /* Espacio entre cada enlace */
+
+}
+
+/* Estilos básicos para los enlaces */
+.nav-links a {
+  color: white;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #ff9900;
+}
+
+/* Contenedor del logo */
+.logo {
+  display: flex;
+  align-items: center;
+  height: 50px; /* Define una altura máxima para el menú */
+}
+
+/* La imagen del logo */
+.logo img {
+  height: 200%;     /* Se adapta a la altura del contenedor .logo */
+  width: auto;      /* Mantiene la proporción original */
+  display: block;
+}

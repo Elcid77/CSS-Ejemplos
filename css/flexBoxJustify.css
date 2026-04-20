@@ -1,0 +1,42 @@
+/* Contenedor principal del menú */
+.navbar {
+  display: flex;
+  justify-content: center;   
+  padding: 1rem 2rem;
+  background-color: #333;
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+ justify-content: space-between;
+ 
+}
+/* justify-content: flex-start;    ← al inicio (default) */
+/* justify-content: flex-end;      → al final */
+/* justify-content: center;        ·· centrado */
+/* justify-content: space-between; |item item item| */
+/* justify-content: space-around;  ( item item item ) */
+/* justify-content: space-evenly;  igual espacio entre todo */
+
+.nav-links a {
+  font-size: 1.5rem;
+}
+.nav-links a:hover {
+  color: #ff9900;
+}
+
+/* Contenedor del logo */
+.logo {
+  display: flex;
+  align-items: center;
+  height: 50px; /* Define una altura máxima para el menú */
+}
+
+/* La imagen del logo */
+.logo img {
+  height: 200%; /* Se adapta a la altura del contenedor .logo */
+  width: auto; /* Mantiene la proporción original */
+  display: block;
+}

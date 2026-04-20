@@ -1,0 +1,64 @@
+/* Contenedor principal del menú */
+.navbar {
+  display: flex;
+  /* justify-content: space-between; Separa el logo de los links */
+  align-items: center;            /* Centra verticalmente los elementos */
+  padding: 1rem 2rem;
+  background-color: #333;
+  color: white;
+}
+
+/* La lista de enlaces */
+.nav-links {
+  display: flex;                  /* Convierte la lista en fila */
+  gap: 20px;                      /* Espacio entre cada enlace */
+
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  padding: 20px;
+
+  /* --- CAMBIA ESTO PARA VER EL EFECTO --- */
+
+  /* 1. Fila normal (Horizontal) */
+  /* flex-direction: row;  */
+  /* Los elementos se alinean de izquierda a derecha. 
+     Es el comportamiento por defecto de Flexbox. */
+
+  /* 2. Fila invertida */
+  /* Los elementos se alinean a la derecha y en orden inverso: 
+     [Proyectos] [Servicios] [Inicio] */
+
+  /* 3. Columna (Vertical) */
+  /* flex-direction: column; */
+  /* Ideal para menús móviles. Los elementos se apilan uno 
+     debajo del otro. El eje principal ahora es vertical. */
+
+  /* 4. Columna invertida */
+  /* flex-direction: column-reverse; */
+  /* Se apilan verticalmente pero empezando desde abajo:
+     [Proyectos] está arriba e [Inicio] queda al final. */
+}
+.nav-links a {
+  font-size: 1.5rem;
+}
+.nav-links a:hover {
+  color: #ff9900;
+}
+
+/* Contenedor del logo */
+.logo {
+  display: flex;
+  align-items: center;
+  height: 50px; /* Define una altura máxima para el menú */
+}
+
+/* La imagen del logo */
+.logo img {
+  height: 160%;     /* Se adapta a la altura del contenedor .logo */
+  width: auto;      /* Mantiene la proporción original */
+  display: block;
+}
